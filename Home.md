@@ -23,6 +23,6 @@ __Table of content__
 ![STOP](image/i2c_end.jpg "LCD")
 
 ## LCD<a id="lcd"></a>
-![LCD](image/LCD.jpg "LCD")
+![LCD](image/Lcd.jpg "LCD")
 
 
