@@ -11,16 +11,16 @@ __Table of content__
 - [LCD](#lcd)
 
 ## OVERVIEW<a id="overview"></a>
-![OVERVIEW](image/i2c_overview.jpg "LCD")
+![OVERVIEW](image/i2c_overview.jpg "Overview")
 
 ## ADDRESS<a id="address"></a>
-![ADDRESS](image/i2c_address.jpg "LCD")
+![ADDRESS](image/i2c_address.jpg "Addressing")
 
 ## DATA<a id="data"></a>
-![DATA ](image/i2c_data.jpg "LCD")
+![DATA ](image/i2c_data.jpg "data")
 
 ## STOP<a id="stop"></a>
-![STOP](image/i2c_end.jpg "LCD")
+![STOP](image/i2c_end.jpg "data and stop")
 
 ## LCD<a id="lcd"></a>
 ![LCD](image/LCD.jpg "LCD")
