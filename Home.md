@@ -9,7 +9,7 @@ __Table of content__
 
 
 ## I2C_LCD<a id="lcd_i2c"></a>
-Read more [i2c_lcd.src](./I2C_LCD.md).
+Read more [i2c_lcd.src](I2C_LCD.md).
 
 ## I2C<a id="i2c"></a>
 Read more [i2c.src](./I2C.md).
