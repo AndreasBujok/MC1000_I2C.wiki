@@ -4,8 +4,8 @@ Welcome to the MC1000_I2C wiki!
 
 __Table of content__
 
-- [I2V_LCD](#i2c_lcd)
-- [IC2](#i2c)
+- [I2C_LCD](#i2c_lcd)
+- [I2C](#i2c)
 
 
 ## I2C_LCD<a id="lcd_i2c"></a>
