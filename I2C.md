@@ -31,6 +31,6 @@ For the Proof of Concept **SW1** will be used for the Adress and **SW2** for the
 
 ## SALEAE<a id="saleae"></a>
 
-See the [**SALEAE**](https://github.com/AndreasBujok/MC1000_I2C/tree/master/saleae) logicdata files for the Assembler file within the [**MC1000_I2C**](https://github.com/AndreasBujok/MC1000_I2C/tree/master/saleae) repository.
+See the [**SALEAE**](https://github.com/AndreasBujok/MC1000_I2C/tree/master/saleae) logicdata files for the Assembler file within the [**MC1000_I2C**](https://github.com/AndreasBujok/MC1000_I2C/tree/master) repository.
 
 [Top](#overview)
