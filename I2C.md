@@ -13,7 +13,7 @@ The 8039 Assembler file [i2c.src](https://github.com/AndreasBujok/MC1000/tree/ma
 
 ## FUNCTION<a id="function"></a>
 
-The Mainboard has some DIP-Switches (German: "*Mäuseklavier*") for multiple purposes.\  
+The Mainboard has some DIP-Switches (German: "*Mäuseklavier*") for multiple purposes.   
 Two of them (**S1** and **S2**) are only for binary pattern, recognized by an SN74145 BCD-to-Decimal Decoder.
   
 ![FUNCTION](image/Sw1_sw2.jpg "SW1 SW2")
