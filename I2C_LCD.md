@@ -97,7 +97,7 @@ See the [**SALEAE**](https://github.com/AndreasBujok/MC1000_I2C/tree/master/sale
 
 -------------
 **Write of "Function Set" (2 x 4bit)** 
-![OVERVIEW](image/i2c_lcd.jpg "Overview")
+![OVERVIEW](image/i2c_lcd.JPG "Overview")
 
 -------------
 **Complete Sequence**
