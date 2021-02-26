@@ -1,1 +1,1 @@
-Sidebar
+*MC1000 with Intel 8039*
