@@ -56,7 +56,7 @@ Only on the fourth try to set the command "*Function Set*", the setting of the i
 
 There are an interesting links about the LCD mystery on the webpage of [**Donald Weiman**](http://web.alfredstate.edu/faculty/weimandn/lcd/lcd_initialization/lcd_initialization_index.html).
 
-> **_NOTE:_**  **<font color='red'>address or data must be stable until the falling edge on pin E.</font>**.
+> **_NOTE:_**  **<font color='red'>On falling edge of pin E, the address or data must be stable at that point.</font>**.
 
 ## LCD MEMORY<a id="lcd_display"></a>
 
